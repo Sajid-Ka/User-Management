@@ -1,0 +1,78 @@
+/* General styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    /* background: linear-gradient(to bottom right,rgb(221, 82, 82),rgb(81, 182, 229)); */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+  }
+  
+  /* Homepage container */
+  /* .homepage-container {
+    text-align: center;
+    background: rgb(73, 65, 218);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+    width: 100%;
+    animation: fadeIn 1s forwards;
+  }
+   */
+  /* Welcome message */
+  .welcome-message h4 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #0011ff;
+  }
+  
+  .welcome-message p {
+    font-size: 18px;
+    margin-top: 5px;
+  }
+  
+  .highlight {
+    font-weight: bold;
+    color: #ffec99;
+  }
+  
+  /* Logout section */
+  .logout-section {
+    margin-top: 20px;
+  }
+  
+  .logout-button {
+    /* background: linear-gradient(to right, #ff6f61, #ff4757); */
+    background-color: rgb(0, 94, 255);
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+  }
+  
+  .logout-button:hover {
+    /* background: linear-gradient(to right, #e04338, #ff3030); */
+    background-color: aqua;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  

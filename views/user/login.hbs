@@ -1,0 +1,60 @@
+
+<link rel="stylesheet" href="/styles/userlogin.css">
+
+<body>
+  <div class="container">
+    <div class="form-box">
+      <h1>Login</h1>
+      <form method="POST" action="/user/login ">
+           
+        <input type="text" id="message" value="{{{message}}}" name="message" hidden>   
+
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Enter your username" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit" class="btn">Login</button>
+        <p class="signup-link">Don't have an account? <a href="/user/register">Sign up</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+
+<script>
+
+document.addEventListener('DOMContentLoaded',function(){
+  document.querySelector('form').addEventListener('submit',formValidate)
+    
+});
+
+
+const message = document.getElementById('message').value;
+
+if(message){
+  swal(message);
+}
+
+
+ function formValidate(e) {
+
+    e.preventDefault();
+    var username = document.getElementById('username').value;
+    var password = document.getElementById('password').value;
+
+    if (username =="" || password ==""){
+      swal("All fields are required");
+      return false;
+    }
+
+    e.target.submit();
+    return true;
+
+}
+
+
+</script>
+

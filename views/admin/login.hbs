@@ -1,0 +1,30 @@
+<link rel="stylesheet" href="/styles/adminlogin.css">
+
+  <div class="login-container">
+    <h2>Admin Login</h2>
+    <form action="/admin/login" method="POST">
+
+    <input type="text" id="message" value="{{{message}}}" name="message" hidden >
+      <div class="input-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+      </div>
+      <div class="input-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      </div>
+      <button type="submit" class="login-btn">Login</button>
+    </form> 
+  </div>
+
+
+<script>
+
+const message = document.getElementById('message').value;
+
+if(message){
+  swal(message);
+}
+
+
+</script>
